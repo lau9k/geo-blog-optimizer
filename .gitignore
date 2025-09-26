@@ -1,0 +1,29 @@
+# root
+node_modules
+.env
+.DS_Store
+dist
+
+# client
+client/node_modules
+client/dist
+
+# server
+server/node_modules
+server/dist
+
+# Environment files
+.env.local
+.env.production
+.env.development
+
+# API Keys (never commit these)
+**/api-keys.json
+**/secrets.json
+
+# Node.js binary (local installation)
+node-v20.10.0-darwin-x64/
+node.tar.gz
+
+# Build artifacts
+*.log
